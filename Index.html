@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Little Things | Nethra</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'DM Sans',sans-serif;background:#fffaff;color:#55405f;line-height:1.7}
+
+header{position:sticky;top:0;z-index:10;background:#fffaff;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 3px 15px #d9b7d533}
+.logo{font:23px Pacifico;color:#a45db4;text-decoration:none}
+nav{display:flex;gap:18px}
+nav a{color:#705779;text-decoration:none;font-weight:bold}
+nav a:hover{color:#e56eaa}
+.menu{display:none;padding:8px 12px;border:0;border-radius:10px;background:#f3e1fa;font-size:20px}
+
+.hero{min-height:610px;padding:65px 8%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;background:linear-gradient(120deg,#ffe0ed,#eadcff,#d8f3fa)}
+.hero small,.tag{color:#a6539c;letter-spacing:2px;font-weight:bold}
+h1{font:clamp(45px,6vw,75px)/1.1 'Playfair Display';margin:20px 0;color:#503b60}
+h1 em,h2 em{font-family:Pacifico;color:#d65f9e;font-weight:normal}
+.hero p{font-size:18px;color:#76627e}
+.btn{display:inline-block;margin-top:22px;padding:13px 27px;border-radius:30px;background:linear-gradient(90deg,#a65bc0,#e56eaa);color:white;text-decoration:none;font-weight:bold;transition:.3s}
+.btn:hover{transform:translateY(-5px)}
+.script{font:18px Pacifico;color:#a46aab;margin-top:20px}
+
+.art{height:370px;max-width:430px;width:100%;margin:auto;position:relative;border-radius:50% 50% 35% 35%;background:linear-gradient(150deg,#d9cafa,#f8cde5,#ffe9bd);overflow:hidden;box-shadow:0 15px 40px #b58ac755}
+.sun{position:absolute;top:12%;right:15%;width:120px;height:120px;background:#fff0ad;border-radius:50%;box-shadow:0 0 40px #fff0ad}
+.rainbow{position:absolute;top:37%;left:25%;width:210px;height:140px;border:15px solid #fff9;border-bottom:0;border-radius:150px 150px 0 0;box-shadow:inset 0 12px #f5a6c9,inset 0 25px #f8d48c,inset 0 38px #a9d9db}
+.girl{position:absolute;bottom:-10%;left:35%;width:145px;height:160px;border-radius:55% 55% 0 0;background:linear-gradient(90deg,#63435b,#eea5c8)}
+.girl:before{content:"🎀";position:absolute;top:-30px;right:0;font-size:40px}
+.cat{position:absolute;bottom:10%;left:8%;font-size:65px}
+.flower{position:absolute;font-size:35px;color:white;animation:float 3s infinite alternate}
+.f1{top:15%;left:12%}.f2{right:8%;bottom:20%}.f3{top:48%;right:10%}
+@keyframes float{to{transform:translateY(-15px) rotate(15deg)}}
+
+section.content{padding:80px 8%;text-align:center}
+h2{font:clamp(32px,4vw,48px) 'Playfair Display';margin:10px 0}
+.subtitle{color:#88758e;margin-bottom:30px}
+.about{background:linear-gradient(120deg,#fff0f7,#f0e7ff);padding:35px;text-align:left;border-radius:28px;max-width:950px;margin:30px auto;box-shadow:0 12px 35px #b88fbd25}
+.about h3{font:26px 'Playfair Display';color:#a65ba9;margin-bottom:15px}
+.about p{margin:12px 0;color:#705f79}
+.quote{font:italic 20px 'Playfair Display';color:#a15b9e;background:#eee2fa;padding:25px;border-radius:20px;max-width:750px;margin:30px auto}
+
+#journey{background:linear-gradient(120deg,#f2e8ff,#e3f5fa)}
+#interests{background:#fff8ed}
+#stories{background:linear-gradient(120deg,#fff0f7,#f2eaff)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:35px;text-align:left}
+.card{padding:27px;border-radius:25px;transition:.3s;box-shadow:0 8px 25px #9278a522}
+.card:hover{transform:translateY(-8px)}
+.card span{font-size:40px}
+.card h3{font:23px 'Playfair Display';margin:12px 0}
+.card p{color:#76677e}
+.school{background:#ffe0ed}
+.college{background:#e5dcff}
+.future{background:#d9f2f8}
+.pink{background:#ffe2ee}
+.yellow{background:#fff0c6}
+.blue{background:#dff3fa}
+.purple{background:#eee3ff}
+
+.story{padding:25px;border-radius:24px;background:white;box-shadow:0 10px 25px #a68bb522;border-top:7px solid #efa7cb}
+.story:nth-child(2){border-color:#f1d17c}
+.story:nth-child(3){border-color:#bba2e8}
+.story h3{font:22px 'Playfair Display';margin:12px 0}
+.story p{color:#76677e}
+
+.banner{text-align:center;padding:60px 15px;background:linear-gradient(100deg,#f8cee2,#e5d8fa,#d8f0f8);color:#86558f}
+.banner p{font:italic 30px 'Playfair Display'}
+
+#contact p{max-width:550px;margin:15px auto;color:#77677f}
+footer{padding:25px;text-align:center;background:#513b60;color:white}
+footer p{font-size:13px}
+
+.reveal{opacity:0;transform:translateY(25px);transition:.8s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:750px){
+ header{padding:12px 5%}
+ .menu{display:block}
+ nav{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:20px;flex-direction:column;align-items:center}
+ nav.open{display:flex}
+ .hero{grid-template-columns:1fr;padding:55px 7%}
+ .hero h1{font-size:48px}
+ .art{height:300px}
+ section.content{padding:60px 7%}
+ .cards{grid-template-columns:1fr}
+ .about{padding:24px}
+ .banner p{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="#home" class="logo">♡ The Little Things</a>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#journey">Journey</a>
+<a href="#interests">Interests</a>
+<a href="#stories">Stories</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<small>✿ WELCOME TO MY LITTLE WORLD ✿</small>
+<h1>Life is made of<br><em>little moments.</em></h1>
+<p>A colourful corner filled with thoughts, dreams, creativity and all the little things that make life special.</p>
+<a href="#about" class="btn">Explore my world ↓</a>
+<div class="script">Made with curiosity & a little bit of magic ✨</div>
+</div>
+<div class="art">
+<div class="sun"></div>
+<div class="rainbow"></div>
+<div class="girl"></div>
+<div class="cat">🐈</div>
+<div class="flower f1">✿</div>
+<div class="flower f2">❀</div>
+<div class="flower f3">✧</div>
+</div>
+</section>
+
+<section class="content reveal" id="about">
+<div class="tag">✦ GET TO KNOW ME ✦</div>
+<h2>A Little About <em>Me</em> 💜</h2>
+<p class="subtitle">Every little detail makes me who I am.</p>
+<div class="about">
+<h3>Hey, I'm Nethra! 🌸</h3>
+<p>Welcome to my little corner of the internet! I'm a curious learner and creative thinker who believes that life is a beautiful collection of little moments.</p>
+<p>I love exploring new ideas, learning interesting things, discovering technology and expressing myself through creativity.</p>
+<p>My school journey began at <b>St. Mary's Matriculation Higher Secondary School</b>. Today, I'm continuing my learning journey at <b>SRM Valliammai Engineering College</b>, exploring the exciting world of Computer Science and Engineering.</p>
+<p>This blog is my own little universe — a place to share thoughts, interests, experiences and imagination. I'm still discovering what I can become, and that's what makes the journey exciting!</p>
+</div>
+<div class="quote">"A mind full of ideas, a heart full of dreams and a journey full of possibilities." 💗</div>
+</section>
+
+<section class="content reveal" id="journey">
+<div class="tag">✦ LITTLE STEPS, BIG DREAMS ✦</div>
+<h2>My Learning <em>Journey</em> 🌱</h2>
+<p class="subtitle">Every chapter adds something special to the story.</p>
+<div class="cards">
+<div class="card school"><span>📚</span><h3>School Days</h3><b>St. Mary's Matriculation Higher Secondary School</b><p>A chapter of learning, friendships, memories and new beginnings.</p></div>
+<div class="card college"><span>🎓</span><h3>College Life</h3><b>SRM Valliammai Engineering College</b><p>Exploring Computer Science and Engineering, building skills and discovering possibilities.</p></div>
+<div class="card future"><span>🚀</span><h3>What's Next?</h3><b>Always learning, always growing</b><p>More ideas to explore, more skills to build and more dreams to follow.</p></div>
+</div>
+</section>
+
+<section class="content reveal" id="interests">
+<div class="tag">✦ THINGS THAT SPARK JOY ✦</div>
+<h2>My Little <em>Interests</em> 🎨</h2>
+<p class="subtitle">A few things that make my world brighter.</p>
+<div class="cards">
+<div class="card pink"><span>💻</span><h3>Coding & Technology</h3><p>Exploring how ideas can turn into something useful and exciting.</p></div>
+<div class="card yellow"><span>🎨</span><h3>Creativity</h3><p>Finding colourful ways to express thoughts and imagination.</p></div>
+<div class="card blue"><span>📖</span><h3>Learning</h3><p>Collecting knowledge and enjoying every new discovery.</p></div>
+</div>
+</section>
+
+<section class="content reveal" id="stories">
+<div class="tag">✦ NOTES FROM MY WORLD ✦</div>
+<h2>Little <em>Stories</em> 💌</h2>
+<p class="subtitle">Small thoughts can make lovely stories.</p>
+<div class="cards">
+<div class="story"><span>🌷</span><h3>Finding Magic in Everyday Moments</h3><p>Sometimes the smallest things become our favourite memories.</p></div>
+<div class="story"><span>🌈</span><h3>Growing at My Own Pace</h3><p>Every little step counts, even when progress feels quiet.</p></div>
+<div class="story"><span>🦋</span><h3>Curiosity Starts Something</h3><p>One question can lead to a whole new world of possibilities.</p></div>
+</div>
+<p class="script">✧ More little stories are on their way… ✧</p>
+</section>
+
+<div class="banner">
+<p>Make room for wonder.<br>There is beauty in becoming. ✨</p>
+</div>
+
+<section class="content reveal" id="contact">
+<div class="tag">✦ UNTIL THE NEXT LITTLE STORY ✦</div>
+<h2>Let's stay <em>connected</em> 💌</h2>
+<p>Thank you for visiting my little world. Keep exploring, keep creating and take a little happiness with you!</p>
+<a class="btn" href="mailto:YOUR-EMAIL@example.com">Say Hello ♡</a>
+</section>
+
+<footer>
+<h3>The Little Things ✿</h3>
+<p>Made with 💗 by Nethra | © 2026</p>
+<a href="#home" style="color:white">Back to top ↑</a>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+ entries.forEach(entry => {
+  if(entry.isIntersecting){
+   entry.target.classList.add('visible');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(section=>{
+ observer.observe(section);
+});
+
+document.querySelectorAll('nav a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  document.querySelector('nav').classList.remove('open');
+ });
+});
+</script>
+
+</body>
+</html>
