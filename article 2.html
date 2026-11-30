@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Heritage Diaries | Travel Blog</title>
+
+<style>
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+html {
+ scroll-behavior: smooth;
+}
+
+body {
+ font-family: Georgia, serif;
+ background: #f7eddd;
+ color: #493525;
+ line-height: 1.9;
+}
+
+nav {
+ background: #422b20;
+ padding: 18px;
+ text-align: center;
+ position: sticky;
+ top: 0;
+ z-index: 10;
+}
+
+nav a {
+ color: #f8d99b;
+ text-decoration: none;
+ margin: 12px;
+ font-size: 14px;
+ font-weight: bold;
+}
+
+.hero {
+ text-align: center;
+ padding: 90px 20px;
+ background: linear-gradient(135deg,#57321f,#a66b3f,#e0ad70);
+ color: white;
+ border-radius: 0 0 65px 65px;
+}
+
+.hero h1 {
+ font-size: clamp(35px,7vw,65px);
+ letter-spacing: 3px;
+}
+
+.hero p {
+ font-size: 19px;
+ margin-top: 15px;
+}
+
+.tag {
+ display: inline-block;
+ padding: 10px 25px;
+ background: #ffe6b0;
+ color: #603b20;
+ border-radius: 30px;
+ margin-top: 25px;
+}
+
+.container {
+ max-width: 950px;
+ margin: 45px auto;
+ padding: 20px;
+}
+
+.intro {
+ text-align: center;
+ padding: 30px;
+}
+
+.intro h2 {
+ color: #a66b3f;
+ font-size: 30px;
+}
+
+.card {
+ background: #fffaf1;
+ padding: 32px;
+ border-radius: 22px;
+ margin-bottom: 28px;
+ box-shadow: 0 8px 25px #77512b20;
+ transition: 0.4s;
+}
+
+.card:hover {
+ transform: translateY(-5px);
+}
+
+.card h2 {
+ color: #a15c32;
+ margin-bottom: 12px;
+ font-size: 25px;
+}
+
+.card p {
+ text-align: justify;
+ font-size: 16px;
+}
+
+.gold { border-left: 7px solid #d6a33f; }
+.rose { border-left: 7px solid #ce7d73; }
+.green { border-left: 7px solid #718b63; }
+.blue { border-left: 7px solid #7297a4; }
+
+.quote {
+ text-align: center;
+ background: linear-gradient(120deg,#f4d5a4,#edc6a0);
+ padding: 35px;
+ border-radius: 25px;
+ color: #714422;
+ font-size: 23px;
+ font-weight: bold;
+ margin: 35px 0;
+}
+
+.highlights {
+ display: grid;
+ grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+ gap: 18px;
+ margin-top: 20px;
+}
+
+.highlight {
+ background: #f3e2c7;
+ padding: 22px;
+ border-radius: 18px;
+ text-align: center;
+}
+
+.highlight h3 {
+ color: #925b2b;
+ margin-bottom: 8px;
+}
+
+footer {
+ background: #422b20;
+ color: #ffe3ae;
+ text-align: center;
+ padding: 45px 20px;
+ border-radius: 45px 45px 0 0;
+ margin-top: 50px;
+}
+
+@media(max-width:600px) {
+ nav a { margin: 5px; font-size: 11px; }
+ .card { padding: 22px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ <a href="#home">HOME</a>
+ <a href="#journey">MY JOURNEY</a>
+ <a href="#beauty">BEAUTY</a>
+ <a href="#experience">EXPERIENCE</a>
+ <a href="#conclusion">CONCLUSION</a>
+</nav>
+
+<header class="hero" id="home">
+ <h1>🏛️ THE HERITAGE DIARIES</h1>
+ <p>A Beautiful Journey Through History and Culture</p>
+ <div class="tag">✨ Exploring the Timeless Taj Mahal ✨</div>
+</header>
+
+<main class="container">
+
+<section class="intro">
+ <h2>Welcome, Travel Lovers! 🌍</h2>
+ <p>
+ Every historical place has a story to tell.
+ Come with me on a memorable journey to discover
+ one of India's most beautiful monuments!
+ </p>
+</section>
+
+<section class="card gold" id="journey">
+ <h2>🌅 1. A Memorable Beginning</h2>
+ <p>
+ Travelling is one of the best ways to learn about
+ different cultures, traditions and histories.
+ Recently, I had the wonderful opportunity to visit
+ the famous Taj Mahal in Agra. I was very excited
+ because I had always wanted to see this beautiful
+ monument with my own eyes. I started my journey
+ with my family, carrying my camera and a heart
+ full of excitement. The journey itself was enjoyable,
+ and I was eagerly waiting to reach our destination.
+ </p>
+</section>
+
+<section class="card rose">
+ <h2>🏛️ 2. First Look at the Taj Mahal</h2>
+ <p>
+ As soon as I entered the monument, I was amazed
+ by its beauty. The magnificent white marble
+ structure looked peaceful and elegant. The
+ beautiful gardens, fountains and artistic designs
+ made the entire place look like a dream.
+ I spent some time admiring the architecture
+ and taking photographs. The monument looked
+ especially beautiful under the bright sunlight.
+ It was truly a wonderful sight to remember.
+ </p>
+</section>
+
+<section class="card green" id="beauty">
+ <h2>🌸 3. History Behind the Monument</h2>
+ <p>
+ The Taj Mahal was built by Mughal Emperor Shah
+ Jahan in memory of his wife Mumtaz Mahal.
+ It is situated on the banks of the Yamuna River
+ in Agra, Uttar Pradesh. Its construction began
+ in 1632 and it was completed around 1653.
+ The monument is famous for its beautiful white
+ marble architecture, artistic carvings and
+ symmetrical design. It is recognised as a UNESCO
+ World Heritage Site and is admired by people
+ from different parts of the world.
+ </p>
+</section>
+
+<div class="quote">
+ "A journey into history is a journey into the
+ heart of our culture." ✨
+</div>
+
+<section class="card blue" id="experience">
+ <h2>📸 4. My Wonderful Experiences</h2>
+ <p>
+ During my visit, I explored the beautiful gardens
+ and observed the detailed artwork on the marble
+ walls. I enjoyed taking pictures with my family
+ and learning interesting facts about the monument.
+ I also noticed visitors from different countries
+ admiring its beauty. The peaceful atmosphere
+ made the experience even more special.
+ Every corner offered something interesting to
+ discover. I felt proud of India's rich historical
+ and architectural heritage.
+ </p>
+</section>
+
+<section class="card gold">
+ <h2>🍂 5. Things I Loved About the Visit</h2>
+
+ <div class="highlights">
+  <div class="highlight">
+   <h3>🏛️ Architecture</h3>
+   <p>Beautiful marble designs and artistic work.</p>
+  </div>
+
+  <div class="highlight">
+   <h3>🌳 Gardens</h3>
+   <p>Green surroundings and peaceful views.</p>
+  </div>
+
+  <div class="highlight">
+   <h3>📷 Memories</h3>
+   <p>Wonderful photographs with my family.</p>
+  </div>
+
+  <div class="highlight">
+   <h3>📚 History</h3>
+   <p>Interesting stories about India's past.</p>
+  </div>
+ </div>
+</section>
+
+<section class="card rose">
+ <h2>💡 6. What I Learned From This Trip</h2>
+ <p>
+ This visit taught me the importance of protecting
+ our historical monuments. Heritage sites are not
+ just old buildings; they represent the knowledge,
+ creativity and traditions of earlier generations.
+ We should keep these places clean and respect
+ their historical value. Every monument deserves
+ care and protection so that future generations
+ can also experience its beauty.
+ </p>
+</section>
+
+<section class="card green" id="conclusion">
+ <h2>💖 7. Conclusion – A Journey to Remember</h2>
+ <p>
+ My visit to the Taj Mahal was an unforgettable
+ experience. I returned home with beautiful
+ memories, interesting knowledge and a deeper
+ appreciation for Indian history. This trip reminded
+ me that travelling is not only about visiting new
+ places but also about learning new things and
+ understanding our cultural heritage. I would
+ love to visit more historical places in the future.
+ The Taj Mahal will always remain a special
+ destination in my travel memories.
+ </p>
+</section>
+
+<div class="quote">
+ 🌍 Explore More. Learn More. Create Memories!
+ <br><br>
+ 🏛️ Proud of Our Heritage! ❤️
+</div>
+
+</main>
+
+<footer>
+ <h2>✨ Thank You for Travelling With Me! ✨</h2>
+ <p>Every monument has a story. Every journey creates a memory.</p>
+ <p>© 2026 | The Heritage Diaries</p>
+</footer>
+
+</body>
+  </html>
+  
