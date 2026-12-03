@@ -1,0 +1,604 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beyond The Exam | Mind Matters</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #000000;
+    color: #D8C2FF;
+    font-family: Arial, sans-serif;
+    line-height: 1.9;
+}
+
+/* NAVBAR */
+nav {
+    background: #080808;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #8000FF;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #A855FF;
+    font-size: 25px;
+    font-weight: bold;
+    text-shadow: 0 0 15px #8000FF;
+}
+
+nav a {
+    color: #C8A2FF;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #FFFFFF;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background:
+    linear-gradient(#000000b8,#000000eb),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600')
+    center/cover;
+}
+
+.tag {
+    color: #C084FC;
+    border: 1px solid #8000FF;
+    padding: 12px 25px;
+    border-radius: 30px;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    color: #A855FF;
+    font-size: clamp(45px,9vw,95px);
+    margin: 25px 0;
+    text-shadow: 0 0 30px #8000FF;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #8000FF; }
+    to { text-shadow: 0 0 40px #A855FF; }
+}
+
+.hero p {
+    max-width: 750px;
+    font-size: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8000FF;
+    color: white;
+    padding: 15px 35px;
+    margin-top: 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 0 20px #8000FF;
+}
+
+/* MAIN */
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 75px 0;
+}
+
+.heading {
+    color: #A855FF;
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+/* INTRO */
+.intro {
+    background: #100819;
+    padding: 40px;
+    border: 2px solid #8000FF;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #35006B;
+}
+
+h2, h3 {
+    color: #B56AFF;
+}
+
+.intro h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* IMAGE */
+.main-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    border: 2px solid #8000FF;
+    border-radius: 20px;
+    margin: 40px 0;
+}
+
+/* CONTENT */
+.article {
+    background: #0D0D0D;
+    padding: 40px;
+    margin: 40px 0;
+    border-left: 5px solid #8000FF;
+    border-radius: 15px;
+    transition: .4s;
+}
+
+.article:hover {
+    box-shadow: 0 0 25px #8000FF;
+    transform: translateY(-5px);
+}
+
+.article h2 {
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+.article p {
+    margin-bottom: 18px;
+}
+
+.article ul {
+    padding-left: 30px;
+}
+
+.article li {
+    margin: 10px 0;
+}
+
+/* IMAGE GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+    margin: 45px 0;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    border: 2px solid #8000FF;
+    border-radius: 18px;
+    transition: .4s;
+}
+
+.gallery img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.03);
+    box-shadow: 0 0 25px #8000FF;
+}
+
+/* QUOTE */
+.quote {
+    background: #100819;
+    padding: 60px 30px;
+    margin: 60px 0;
+    border: 2px solid #8000FF;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 25px #4B0082;
+}
+
+.quote h2 {
+    font-size: 32px;
+    font-style: italic;
+}
+
+/* FOOTER */
+footer {
+    background: #050505;
+    border-top: 2px solid #8000FF;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px #8000FF;
+}
+
+/* MOBILE */
+@media(max-width:650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .intro, .article {
+        padding: 25px;
+    }
+
+    .main-img {
+        height: 240px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">💜 MIND MATTERS</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#tips">Tips</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#message">Message</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="tag">MENTAL HEALTH CLUB PRESENTS</div>
+
+    <h1>BEYOND<br>THE EXAM</h1>
+
+    <p>
+        YOUR MARKS DON'T DEFINE YOUR WORTH!
+        <br>
+        A journey towards a peaceful mind,
+        positive thinking and academic confidence.
+    </p>
+
+    <a href="#about" class="btn">EXPLORE THE ARTICLE ↓</a>
+</section>
+
+<div class="container">
+
+<!-- INTRODUCTION -->
+<section class="intro" id="about">
+
+    <h2>🌙 A Message to Every Student</h2>
+
+    <p>
+        Student life is one of the most beautiful stages
+        of life. It is filled with friendship, learning,
+        dreams and unforgettable memories. But examinations
+        sometimes bring fear, tension and pressure.
+    </p>
+
+    <p>
+        Students often worry about marks, difficult subjects,
+        parental expectations and competition. Sometimes
+        even opening a textbook can feel stressful.
+    </p>
+
+    <p>
+        As a student volunteer of our school's Mental Health
+        Club, I believe that mental wellness is just as
+        important as academic success.
+    </p>
+
+    <p>
+        Our goal is to encourage every student to study
+        confidently, maintain a positive attitude and
+        take care of their emotional well-being.
+    </p>
+
+</section>
+
+<img class="main-img"
+src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1400"
+alt="Study desk">
+
+<!-- TABLE OF CONTENTS -->
+<h1 class="heading">✦ YOUR JOURNEY STARTS HERE ✦</h1>
+
+<section class="article">
+    <h2>IN THIS ARTICLE</h2>
+    <p>01. Understanding Exam Stress</p>
+    <p>02. Create a Smart Study Plan</p>
+    <p>03. Take Breaks and Relax</p>
+    <p>04. Healthy Mind and Healthy Body</p>
+    <p>05. Share Your Feelings</p>
+    <p>06. Believe in Yourself</p>
+    <p>07. Mental Health Club Activities</p>
+    <p>08. Final Message</p>
+</section>
+
+<!-- ARTICLE 1 -->
+<section class="article" id="tips">
+    <h2>01. 🧠 Understanding Exam Stress</h2>
+
+    <p>
+        Exam stress is a feeling of worry or nervousness
+        experienced by students before or during examinations.
+        It is common when students have many lessons to study
+        within a limited period.
+    </p>
+
+    <p>Some common causes of exam stress are:</p>
+
+    <ul>
+        <li>Fear of getting low marks.</li>
+        <li>Incomplete portions and difficult subjects.</li>
+        <li>Comparison with classmates.</li>
+        <li>Parental and academic expectations.</li>
+        <li>Lack of proper time management.</li>
+    </ul>
+
+    <p>
+        Understanding the reason behind our stress is
+        the first step towards managing it.
+    </p>
+</section>
+
+<!-- ARTICLE 2 -->
+<section class="article">
+    <h2>02. 📚 Create a Smart Study Plan</h2>
+
+    <p>
+        A proper study timetable makes learning easier
+        and more organised. Instead of studying everything
+        at the last minute, divide your lessons into
+        smaller and achievable tasks.
+    </p>
+
+    <ul>
+        <li>Prepare a daily timetable.</li>
+        <li>Give extra time to difficult subjects.</li>
+        <li>Revise important topics regularly.</li>
+        <li>Set realistic daily goals.</li>
+        <li>Keep your study area organised.</li>
+    </ul>
+
+    <p>
+        Remember: Smart studying is better than studying
+        with unnecessary pressure!
+    </p>
+</section>
+
+<!-- ARTICLE 3 -->
+<section class="article">
+    <h2>03. 🌿 Take Breaks and Relax</h2>
+
+    <p>
+        Studying continuously for long hours can make
+        the brain tired. Short breaks help us refresh
+        our minds and improve concentration.
+    </p>
+
+    <p>
+        During breaks, listen to peaceful music, walk
+        around, drink water or spend some time with family.
+    </p>
+
+    <p>
+        Relaxation is not a waste of time. It is an
+        important part of effective learning.
+    </p>
+</section>
+
+<!-- ARTICLE 4 -->
+<section class="article">
+    <h2>04. 💜 Healthy Mind, Healthy Body</h2>
+
+    <p>
+        Good physical health supports good mental health.
+        Students should maintain healthy habits during
+        examination periods.
+    </p>
+
+    <ul>
+        <li>Get sufficient sleep every night.</li>
+        <li>Eat balanced and nutritious food.</li>
+        <li>Drink enough water.</li>
+        <li>Do simple physical activities.</li>
+        <li>Practise deep breathing.</li>
+    </ul>
+
+    <p>
+        Taking care of your body helps you stay active
+        and focused.
+    </p>
+</section>
+
+<!-- ARTICLE 5 -->
+<section class="article">
+    <h2>05. 🤝 Share Your Feelings</h2>
+
+    <p>
+        Sometimes keeping worries inside can make
+        examination pressure feel even bigger.
+        Talking to someone can help us feel supported.
+    </p>
+
+    <p>
+        Share your feelings with parents, teachers,
+        friends or a school counsellor.
+    </p>
+
+    <p>
+        Every student deserves a safe and friendly
+        environment where they can express their feelings
+        without fear of judgement.
+    </p>
+
+    <p>
+        Asking for help is a positive step towards
+        mental wellness.
+    </p>
+</section>
+
+<!-- ARTICLE 6 -->
+<section class="article">
+    <h2>06. 🚀 Believe in Yourself</h2>
+
+    <p>
+        Every student has different talents, strengths
+        and learning abilities. Never compare your
+        journey with someone else's success.
+    </p>
+
+    <p>
+        Mistakes are opportunities to learn. Difficult
+        subjects can become easier with patience,
+        practice and support.
+    </p>
+
+    <p>
+        One examination cannot decide your complete
+        future. Believe in your abilities and keep
+        moving forward.
+    </p>
+</section>
+
+<!-- ARTICLE 7 -->
+<section class="article">
+    <h2>07. 💜 The Role of Our Mental Health Club</h2>
+
+    <p>
+        A Mental Health Club can create awareness about
+        emotional well-being and encourage students
+        to support one another.
+    </p>
+
+    <ul>
+        <li>Organise stress-awareness programmes.</li>
+        <li>Conduct positive-thinking activities.</li>
+        <li>Encourage friendly group discussions.</li>
+        <li>Share healthy study habits.</li>
+        <li>Promote kindness and peer support.</li>
+    </ul>
+
+    <p>
+        Together, we can build a school environment
+        where mental health is respected and valued.
+    </p>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+
+    <h1 class="heading">✦ A MOMENT OF PEACE ✦</h1>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800"
+        alt="Peaceful sunrise">
+
+        <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800"
+        alt="Peaceful nature">
+
+        <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800"
+        alt="Nature and relaxation">
+
+    </div>
+</section>
+
+<!-- QUOTE -->
+<div class="quote">
+    <h2>
+        "You are more than your marks.<br>
+        You are more than your results.<br>
+        Your dreams are bigger than one exam!"
+    </h2>
+</div>
+
+<!-- CONCLUSION -->
+<section class="article" id="message">
+
+    <h2>08. 🌈 Conclusion – Your Mental Health Matters!</h2>
+
+    <p>
+        Examinations are a part of student life, but
+        they are not the whole of life. Our health,
+        happiness, confidence and dreams are equally
+        important.
+    </p>
+
+    <p>
+        As a student volunteer of the Mental Health Club,
+        my message to every student is simple: Study with
+        dedication, take breaks without guilt, ask for
+        support when needed and believe in yourself.
+    </p>
+
+    <p>
+        Let us create a positive learning environment
+        where every student feels valued, supported
+        and encouraged.
+    </p>
+
+</section>
+
+<!-- FINAL MESSAGE -->
+<div class="final">
+    <h2>💜 BREATHE. BELIEVE. ACHIEVE.</h2>
+
+    <p>
+        Your marks may describe your examination performance,
+        but they can never measure your complete potential.
+    </p>
+
+    <p>
+        Take care of your mind. Believe in your journey.
+        Your future is full of possibilities!
+    </p>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h2>💜 MIND MATTERS</h2>
+
+    <p>Mental Health Club | Student Awareness Blog</p>
+
+    <p>Breathe • Believe • Prepare • Achieve</p>
+
+    <p>Created with care for every student.</p>
+
+    <br>
+
+    <p>© 2026 | Beyond The Exam</p>
+</footer>
+
+</body>
+</html>
